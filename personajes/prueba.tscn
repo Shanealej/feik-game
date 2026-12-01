@@ -1,0 +1,72 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://personajes/feik/feik.tscn" id="1"]
+
+[sub_resource type="GDScript" id="inicio"]
+script/source = "extends Node2D
+
+# si ya esta el mapa, empieza el juego; si no, se queda aqui para probar a Feik
+func _ready() -> void:
+	if ResourceLoader.exists(\"res://mapa/mundo.tscn\"):
+		get_tree().change_scene_to_file.call_deferred(\"res://mapa/mundo.tscn\")
+"
+
+[sub_resource type="RectangleShape2D" id="suelo"]
+size = Vector2(480, 32)
+
+[sub_resource type="RectangleShape2D" id="pilar"]
+size = Vector2(32, 112)
+
+[node name="Prueba" type="Node2D"]
+script = SubResource("inicio")
+
+[node name="Fondo" type="ColorRect" parent="."]
+offset_right = 480.0
+offset_bottom = 272.0
+color = Color(0.11, 0.12, 0.23, 1)
+
+[node name="Suelo" type="StaticBody2D" parent="."]
+position = Vector2(240, 256)
+
+[node name="Forma" type="CollisionShape2D" parent="Suelo"]
+shape = SubResource("suelo")
+
+[node name="Dibujo" type="ColorRect" parent="Suelo"]
+offset_left = -240.0
+offset_top = -16.0
+offset_right = 240.0
+offset_bottom = 16.0
+color = Color(0.24, 0.22, 0.33, 1)
+
+[node name="Pilar1" type="StaticBody2D" parent="."]
+position = Vector2(176, 184)
+
+[node name="Forma" type="CollisionShape2D" parent="Pilar1"]
+shape = SubResource("pilar")
+
+[node name="Dibujo" type="ColorRect" parent="Pilar1"]
+offset_left = -16.0
+offset_top = -56.0
+offset_right = 16.0
+offset_bottom = 56.0
+color = Color(0.24, 0.22, 0.33, 1)
+
+[node name="Pilar2" type="StaticBody2D" parent="."]
+position = Vector2(336, 152)
+
+[node name="Forma" type="CollisionShape2D" parent="Pilar2"]
+shape = SubResource("pilar")
+
+[node name="Dibujo" type="ColorRect" parent="Pilar2"]
+offset_left = -16.0
+offset_top = -56.0
+offset_right = 16.0
+offset_bottom = 56.0
+color = Color(0.24, 0.22, 0.33, 1)
+
+[node name="Feik" parent="." instance=ExtResource("1")]
+position = Vector2(60, 240)
+
+[node name="Camara" type="Camera2D" parent="."]
+anchor_mode = 0
+zoom = Vector2(2, 2)

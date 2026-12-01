@@ -1,0 +1,24 @@
+{
+ "cuadro": [
+  32,
+  18
+ ],
+ "escala": 2.0,
+ "origen": "Elthen: kobold-priest",
+ "animaciones": [
+  {
+   "nombre": "reposo",
+   "fila": 0,
+   "cuadros": 4,
+   "fps": 6,
+   "bucle": true
+  },
+  {
+   "nombre": "hablar",
+   "fila": 1,
+   "cuadros": 4,
+   "fps": 6,
+   "bucle": true
+  }
+ ]
+}

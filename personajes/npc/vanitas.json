@@ -1,0 +1,24 @@
+{
+ "cuadro": [
+  64,
+  42
+ ],
+ "escala": 1.0,
+ "origen": "Elthen: goblin-king",
+ "animaciones": [
+  {
+   "nombre": "reposo",
+   "fila": 0,
+   "cuadros": 4,
+   "fps": 6,
+   "bucle": true
+  },
+  {
+   "nombre": "hablar",
+   "fila": 1,
+   "cuadros": 6,
+   "fps": 8,
+   "bucle": true
+  }
+ ]
+}

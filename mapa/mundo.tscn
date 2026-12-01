@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://mapa/mundo.gd" id="1"]
+[ext_resource type="PackedScene" path="res://personajes/feik/feik.tscn" id="2"]
+
+[sub_resource type="AudioStreamPolyphonic" id="poly"]
+polyphony = 8
+
+[node name="Mundo" type="Node2D" groups=["mundo"]]
+script = ExtResource("1")
+
+[node name="Lejos" type="Parallax2D" parent="."]
+z_index = -20
+scroll_scale = Vector2(0.1, 0.05)
+repeat_size = Vector2(384, 0)
+repeat_times = 3
+
+[node name="FondoLejos" type="Sprite2D" parent="Lejos"]
+position = Vector2(0, -10)
+centered = false
+
+[node name="Cerca" type="Parallax2D" parent="."]
+z_index = -15
+scroll_scale = Vector2(0.4, 0.2)
+repeat_size = Vector2(384, 0)
+repeat_times = 3
+
+[node name="FondoCerca" type="Sprite2D" parent="Cerca"]
+centered = false
+
+[node name="Tinte" type="CanvasModulate" parent="."]
+color = Color(0.941, 0.784, 0.706, 1)
+
+[node name="Detras" type="TileMapLayer" parent="."]
+z_index = -5
+collision_enabled = false
+
+[node name="Suelo" type="TileMapLayer" parent="."]
+
+[node name="Pinchos" type="TileMapLayer" parent="."]
+z_index = 1
+collision_enabled = false
+
+[node name="Cosas" type="Node2D" parent="."]
+
+[node name="Feik" parent="." instance=ExtResource("2")]
+position = Vector2(104, 240)
+
+[node name="Camara" type="Camera2D" parent="."]
+anchor_mode = 0
+zoom = Vector2(2, 2)
+process_callback = 0
+
+[node name="Musica" type="AudioStreamPlayer" parent="."]
+volume_db = -8.0
+
+[node name="Efectos" type="AudioStreamPlayer" parent="."]
+stream = SubResource("poly")
+volume_db = -4.0
+

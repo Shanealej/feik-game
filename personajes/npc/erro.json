@@ -1,0 +1,52 @@
+{
+ "cuadro": [
+  32,
+  17
+ ],
+ "escala": 2.0,
+ "origen": "Elthen: leshy",
+ "animaciones": [
+  {
+   "nombre": "reposo",
+   "fila": 0,
+   "cuadros": 8,
+   "fps": 8,
+   "bucle": true
+  },
+  {
+   "nombre": "hablar",
+   "fila": 1,
+   "cuadros": 8,
+   "fps": 8,
+   "bucle": true
+  },
+  {
+   "nombre": "caminar",
+   "fila": 2,
+   "cuadros": 7,
+   "fps": 8,
+   "bucle": true
+  },
+  {
+   "nombre": "ataque",
+   "fila": 3,
+   "cuadros": 7,
+   "fps": 8,
+   "bucle": false
+  },
+  {
+   "nombre": "dano",
+   "fila": 4,
+   "cuadros": 4,
+   "fps": 8,
+   "bucle": false
+  },
+  {
+   "nombre": "morir",
+   "fila": 5,
+   "cuadros": 5,
+   "fps": 8,
+   "bucle": false
+  }
+ ]
+}
