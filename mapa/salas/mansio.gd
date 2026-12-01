@@ -5,7 +5,7 @@ const SALAS := [
 	{
 		"zona": 1,
 		"pos": Vector2i(5, 0),
-		"deco": [["casa_a", 6, 15], ["farola", 12, 15], ["carro", 15, 15], ["casa_c", 25, 15], ["barril", 22, 15], ["cajas", 23, 15], ["guirnalda", 12, 6, 28]],
+		"deco": [["casa_a", 6, 15], ["farola", 11, 15], ["carro", 15, 15], ["casa_c", 22, 15], ["cajas", 23, 15], ["barril", 27, 15], ["guirnalda", 12, 6, 28]],
 		"lugar": "El Mercado",
 		"ambiente": "luciernagas",
 		"torretas": [],
@@ -36,7 +36,7 @@ const SALAS := [
 	{
 		"zona": 1,
 		"pos": Vector2i(6, 0),
-		"deco": [["farola", 1, 15], ["casa_b", 5, 15], ["barril", 11, 15], ["caja", 16, 15], ["cajas", 18, 15], ["letrero", 20, 15], ["carro", 23, 15], ["casa_a", 27, 15], ["farola", 25, 15], ["guirnalda", 1, 6, 25]],
+		"deco": [["casa_b", 6.5, 15], ["barril", 11, 15], ["cajas", 18, 15], ["casa_a", 23, 15], ["farola", 21, 15], ["carro", 25, 15], ["guirnalda", 1, 6, 25]],
 		"lugar": "El Mercado",
 		"ambiente": "luciernagas",
 		"torretas": [],
@@ -68,7 +68,7 @@ const SALAS := [
 	{
 		"zona": 1,
 		"pos": Vector2i(7, 0),
-		"deco": [["casa_b", 7, 15], ["casa_a", 22, 15], ["farola", 1, 15], ["barril", 6, 12], ["caja", 22, 12]],
+		"deco": [["barril", 5, 12], ["farola", 7, 12], ["caja", 22, 12], ["farola", 24, 12]],
 		"lugar": "El Mercado",
 		"ambiente": "luciernagas",
 		"torretas": [],
@@ -99,7 +99,7 @@ const SALAS := [
 	{
 		"zona": 1,
 		"pos": Vector2i(8, 0),
-		"deco": [["farola", 3, 15], ["farola", 27, 15], ["cajas", 27, 15]],
+		"deco": [["farola", 3, 15], ["caja", 27, 15]],
 		"lugar": "El Mercado",
 		"ambiente": "",
 		"torretas": [],
@@ -130,7 +130,7 @@ const SALAS := [
 	{
 		"zona": 1,
 		"pos": Vector2i(9, 0),
-		"deco": [["casa_b", 5, 15], ["farola", 7, 15], ["pozo", 14, 15], ["letrero", 16, 15], ["estatua", 22, 15], ["farola", 25, 15], ["casa_c", 27, 15]],
+		"deco": [["casa_b", 6.5, 15], ["farola", 6, 15], ["pozo", 15, 15], ["estatua", 22, 15], ["farola", 26, 15], ["casa_c", 21, 15]],
 		"lugar": "La Plaza",
 		"ambiente": "polvo_luna",
 		"torretas": [],
@@ -213,7 +213,7 @@ const SALAS := [
 			"##############################",
 			"..............................",
 			"......................*.....T.",
-			"..k.........T.k...............",
+			"..k.........T.k.............p.",
 			"##############################",
 			"##############################",
 		],
@@ -225,7 +225,7 @@ const SALAS := [
 	{
 		"zona": 1,
 		"pos": Vector2i(12, 0),
-		"deco": [["letrero", 3, 15], ["barril", 27, 15], ["arbol_seco", 26, 15]],
+		"deco": [["arbol_seco", 28, 15], ["barril", 28, 15]],
 		"lugar": "Las Afueras",
 		"ambiente": "niebla",
 		"torretas": [],
@@ -256,7 +256,7 @@ const SALAS := [
 	{
 		"zona": 1,
 		"pos": Vector2i(13, 0),
-		"deco": [["arbol_seco", 2, 15], ["matorral", 7, 15], ["estatua", 16, 15], ["matojo", 18, 15], ["farola", 11, 15], ["arbol_ahorcado", 24, 15], ["lapida_1", 28, 15]],
+		"deco": [["arbol_seco", 2, 15], ["matojo", 7, 15], ["farola", 11, 15], ["estatua", 16, 15], ["arbol_ahorcado", 25, 15], ["lapida_1", 28, 15]],
 		"lugar": "Las Afueras",
 		"ambiente": "niebla",
 		"torretas": [],

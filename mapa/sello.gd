@@ -22,6 +22,8 @@ func _ready() -> void:
 	add_child(_forma)
 	z_index = 3
 	_aviso = Label.new()
+	if ResourceLoader.exists("res://interfaces/tema_feik.tres"):
+		_aviso.theme = load("res://interfaces/tema_feik.tres")
 	_aviso.theme_type_variation = &"AvisoSello"
 	_aviso.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_aviso.size = Vector2(110, 14)

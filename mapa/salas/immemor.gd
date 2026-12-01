@@ -5,7 +5,7 @@ const SALAS := [
 	{
 		"zona": 2,
 		"pos": Vector2i(13, 1),
-		"deco": [["lapida_1", 2, 10], ["arbol_seco", 4, 10], ["matojo", 25, 15], ["lapida_3", 29, 15]],
+		"deco": [["lapida_4", 1, 10], ["matojo", 25, 15]],
 		"lugar": "",
 		"ambiente": "",
 		"torretas": [],
@@ -37,7 +37,7 @@ const SALAS := [
 	{
 		"zona": 2,
 		"pos": Vector2i(14, 1),
-		"deco": [["lapida_2", 6, 11], ["lapida_1", 13, 9], ["lapida_4", 18, 12], ["lapida_3", 24, 10], ["estatua", 1, 15]],
+		"deco": [["lapida_2", 6.5, 11], ["lapida_1", 12.5, 9], ["lapida_4", 18.5, 12], ["lapida_3", 23.5, 10]],
 		"lugar": "",
 		"ambiente": "",
 		"torretas": [],
@@ -99,7 +99,7 @@ const SALAS := [
 	{
 		"zona": 2,
 		"pos": Vector2i(15, 2),
-		"deco": [["lapida_1", 1, 15], ["arbol_ahorcado", 28, 15], ["lapida_3", 27, 15]],
+		"deco": [["lapida_4", 3, 15], ["arbol_ahorcado", 28, 15], ["lapida_3", 27, 15]],
 		"lugar": "",
 		"ambiente": "",
 		"torretas": [],
@@ -162,7 +162,7 @@ const SALAS := [
 	{
 		"zona": 2,
 		"pos": Vector2i(17, 2),
-		"deco": [["lapida_2", 9, 10], ["matorral", 2, 15]],
+		"deco": [["lapida_2", 9.5, 10]],
 		"lugar": "",
 		"ambiente": "",
 		"torretas": [],

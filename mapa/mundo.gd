@@ -463,7 +463,7 @@ func _construir() -> void:
 				var centro := Vector2(c.x * T + T / 2.0, c.y * T + T / 2.0)
 				if interior and ch != "#":
 					detras.set_cell(c, 0, MURO_FONDO[(c.x * 7 + y * 3) % MURO_FONDO.size()])
-				# "#" piedra, = viga, ^<> pinchos, c brasa, * cristal, v velo, x fuego, T/Y gargola, D sello, w muro de fondo, n npc, k cartel
+				# "#" piedra, = viga, ^<> pinchos, c brasa, * cristal, v velo, x fuego, T/Y gargola, D sello, w muro de fondo, p pedestal de fondo, n npc, k cartel
 				match ch:
 					"#":
 						piedra[c] = true
@@ -500,6 +500,8 @@ func _construir() -> void:
 							"intervalo": datos_t[0], "desfase": datos_t[1]})
 					"w":
 						detras.set_cell(c, 0, MURO_FONDO[(c.x * 7 + y * 3) % MURO_FONDO.size()])
+					"p":
+						detras.set_cell(c, 0, Vector2i(1, 1))
 					"D":
 						sello_celdas.append(c)
 					"k":
@@ -642,7 +644,10 @@ func _decorado(nombre: String, pie: Vector2, borde_sala: float) -> void:
 		d.hframes = 4
 		ancho /= 4
 		_antorchas.append(d)
-	d.offset = Vector2(-ancho / 2.0, -alto)
+	# si el png tiene filas transparentes abajo, bajarlo para que toque el suelo
+	var usado := tex.get_image().get_used_rect()
+	var vacio_abajo := alto - usado.end.y if nombre != "antorcha" else 0
+	d.offset = Vector2(-ancho / 2.0, -alto + vacio_abajo)
 	d.position = pie
 	# recortar lo que se sale de su sala, si no se ve flotando en la de al lado
 	var izq := maxf(0.0, borde_sala - (pie.x - ancho / 2.0))

@@ -1,0 +1,157 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="Texture2D" path="res://interfaces/panel.png" id="panel"]
+[ext_resource type="Texture2D" path="res://interfaces/boton.png" id="boton"]
+[ext_resource type="Texture2D" path="res://interfaces/barra.png" id="barra"]
+[ext_resource type="Texture2D" path="res://interfaces/selector.png" id="selector"]
+[ext_resource type="FontFile" path="res://interfaces/Jersey10.ttf" id="fuente"]
+[ext_resource type="FontFile" path="res://interfaces/Jacquard24.ttf" id="fuente_titulo"]
+
+[sub_resource type="StyleBoxTexture" id="caja_menu"]
+texture = ExtResource("panel")
+texture_margin_left = 28.0
+texture_margin_top = 28.0
+texture_margin_right = 28.0
+texture_margin_bottom = 28.0
+content_margin_left = 40.0
+content_margin_top = 30.0
+content_margin_right = 40.0
+content_margin_bottom = 30.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="caja_dialogo"]
+texture = ExtResource("panel")
+texture_margin_left = 28.0
+texture_margin_top = 28.0
+texture_margin_right = 28.0
+texture_margin_bottom = 28.0
+content_margin_left = 30.0
+content_margin_top = 18.0
+content_margin_right = 30.0
+content_margin_bottom = 16.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="caja_contador"]
+texture = ExtResource("barra")
+texture_margin_left = 14.0
+texture_margin_top = 14.0
+texture_margin_right = 14.0
+texture_margin_bottom = 14.0
+content_margin_left = 18.0
+content_margin_top = 6.0
+content_margin_right = 18.0
+content_margin_bottom = 6.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="caja_retrato"]
+texture = ExtResource("selector")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="boton_normal"]
+texture = ExtResource("boton")
+texture_margin_left = 18.0
+texture_margin_top = 18.0
+texture_margin_right = 18.0
+texture_margin_bottom = 18.0
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="boton_foco"]
+texture = ExtResource("boton")
+texture_margin_left = 18.0
+texture_margin_top = 18.0
+texture_margin_right = 18.0
+texture_margin_bottom = 18.0
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+modulate_color = Color(1.6, 1.05, 0.7, 1)
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxEmpty" id="vacio"]
+
+[resource]
+default_font = ExtResource("fuente")
+default_font_size = 20
+Button/colors/font_color = Color(0.984, 0.953, 0.933, 1)
+Button/colors/font_focus_color = Color(0.965, 0.635, 0.325, 1)
+Button/colors/font_hover_color = Color(0.965, 0.635, 0.325, 1)
+Button/colors/font_pressed_color = Color(0.965, 0.635, 0.325, 1)
+Button/colors/font_outline_color = Color(0.078, 0.039, 0.094, 1)
+Button/constants/outline_size = 4
+Button/font_sizes/font_size = 20
+Button/styles/normal = SubResource("boton_normal")
+Button/styles/hover = SubResource("boton_foco")
+Button/styles/focus = SubResource("boton_foco")
+Button/styles/pressed = SubResource("boton_foco")
+Label/colors/font_color = Color(0.984, 0.953, 0.933, 1)
+Label/colors/font_outline_color = Color(0.078, 0.039, 0.094, 1)
+Label/constants/outline_size = 4
+Label/font_sizes/font_size = 20
+PanelContainer/styles/panel = SubResource("caja_menu")
+Dialogo/base_type = &"PanelContainer"
+Dialogo/styles/panel = SubResource("caja_dialogo")
+Contador/base_type = &"PanelContainer"
+Contador/styles/panel = SubResource("caja_contador")
+Retrato/base_type = &"PanelContainer"
+Retrato/styles/panel = SubResource("caja_retrato")
+Transparente/base_type = &"PanelContainer"
+Transparente/styles/panel = SubResource("vacio")
+Titulo/base_type = &"Label"
+Titulo/constants/outline_size = 8
+Titulo/fonts/font = ExtResource("fuente_titulo")
+Titulo/font_sizes/font_size = 48
+Subtitulo/base_type = &"Label"
+Subtitulo/colors/font_color = Color(0.965, 0.635, 0.325, 1)
+Subtitulo/font_sizes/font_size = 20
+NombreDialogo/base_type = &"Label"
+NombreDialogo/colors/font_color = Color(0.965, 0.635, 0.325, 1)
+NombreDialogo/font_sizes/font_size = 20
+TextoDialogo/base_type = &"Label"
+TextoDialogo/font_sizes/font_size = 20
+TextoContador/base_type = &"Label"
+TextoContador/font_sizes/font_size = 20
+NombreZona/base_type = &"Label"
+NombreZona/constants/outline_size = 8
+NombreZona/fonts/font = ExtResource("fuente_titulo")
+NombreZona/font_sizes/font_size = 48
+LugarZona/base_type = &"Label"
+LugarZona/colors/font_color = Color(0.965, 0.635, 0.325, 1)
+LugarZona/font_sizes/font_size = 20
+Creditos/base_type = &"Label"
+Creditos/colors/font_color = Color(0.78, 0.78, 0.9, 1)
+Creditos/font_sizes/font_size = 20
+CreditoSeccion/base_type = &"Label"
+CreditoSeccion/colors/font_color = Color(0.965, 0.635, 0.325, 1)
+CreditoSeccion/fonts/font = ExtResource("fuente_titulo")
+CreditoSeccion/font_sizes/font_size = 24
+Pista/base_type = &"Label"
+Pista/colors/font_color = Color(0.62, 0.62, 0.78, 1)
+Pista/constants/outline_size = 0
+Pista/font_sizes/font_size = 20
+AvisoHablar/base_type = &"Label"
+AvisoHablar/colors/font_color = Color(0.965, 0.635, 0.325, 1)
+AvisoHablar/constants/outline_size = 3
+AvisoHablar/font_sizes/font_size = 10
+AvisoSello/base_type = &"Label"
+AvisoSello/colors/font_color = Color(1, 0.824, 0.478, 1)
+AvisoSello/constants/outline_size = 3
+AvisoSello/font_sizes/font_size = 10

@@ -133,9 +133,13 @@ func _cargar_npc() -> void:
 	dibujo.scale = Vector2(esc, esc)
 	dibujo.position = Vector2(0, -h * esc / 2.0)
 	_aviso = Label.new()
-	_aviso.text = "↑ hablar"
+	_aviso.text = "arriba: hablar"
+	if ResourceLoader.exists("res://interfaces/tema_feik.tres"):
+		_aviso.theme = load("res://interfaces/tema_feik.tres")
 	_aviso.theme_type_variation = &"AvisoHablar"
-	_aviso.position = Vector2(-18, -h * esc - 14)
+	_aviso.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_aviso.size = Vector2(80, 12)
+	_aviso.position = Vector2(-40, -h * esc - 16)
 	_aviso.visible = false
 	add_child(_aviso)
 

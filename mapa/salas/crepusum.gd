@@ -28,7 +28,7 @@ const SALAS := [
 			"######################...#####",
 			"##############################",
 		],
-		"textos": ["Camino de Mansio →\nEl pueblo está al este, pasando el cañón.", "Flechas o WASD: moverse · Z o Espacio: saltar (mantén para saltar más alto)"],
+		"textos": ["Camino de Mansio »\nEl pueblo está al este, pasando el cañón.", "Flechas o WASD: moverse · Z o Espacio: saltar (mantén para saltar más alto)"],
 		"mueve": [],
 		"npcs": [
 		],
@@ -129,7 +129,7 @@ const SALAS := [
 	{
 		"zona": 0,
 		"pos": Vector2i(4, 0),
-		"deco": [["arbol_seco", 1, 15], ["lapida_2", 26, 15]],
+		"deco": [["arbol_seco", 2, 15], ["lapida_2", 26, 15]],
 		"lugar": "",
 		"ambiente": "",
 		"torretas": [],
